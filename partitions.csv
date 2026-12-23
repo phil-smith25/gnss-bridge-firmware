@@ -1,0 +1,10 @@
+# Name,     Type, SubType, Offset,   Size
+nvs,        data, nvs,     0x9000,   0x6000
+phy_init,   data, phy,     0xf000,   0x1000
+# One firmware image serves both roles, so it carries both BLE (rover) and
+# Wi-Fi (base): 3 MB leaves plenty of headroom over the 1 MB default.
+factory,    app,  factory, 0x10000,  0x300000
+# Role + base-station settings, written by tools/flash_bridge.py at flash
+# time (format: include/RoleConfig.h). Kept out of `nvs` so flashing it never
+# touches anything the firmware itself stores there.
+bridgecfg,  data, 0x40,    0x310000, 0x1000

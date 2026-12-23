@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Monitor bridge",
+      "detail": "Serial monitor on a rover or base board (asks which when several are connected; never opens boards marked Other)",
+      "type": "shell",
+      "command": "${env:HOME}/.platformio/penv/bin/python",
+      "args": ["${workspaceFolder}/tools/flash_bridge.py", "--monitor"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated", "focus": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Configure bridge (role / base settings, no reflash)",
+      "detail": "Asks which board, Rover or Base, and the base's Wi-Fi/caster settings; writes only the bridgecfg partition",
+      "type": "shell",
+      "command": "${env:HOME}/.platformio/penv/bin/python",
+      "args": ["${workspaceFolder}/tools/flash_bridge.py", "--configure"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always", "panel": "dedicated", "focus": true },
+      "problemMatcher": []
+    }
+  ]
+}

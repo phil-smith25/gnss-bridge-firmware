@@ -16,6 +16,14 @@ The full setup guide, including the wiring diagram, is in the
 [GNSS Tracker User Manual](https://phil-smith25.github.io/gnss-tracker-site/GNSS-Tracker-User-Manual.epub).
 Support: [gnsstracker.support@icloud.com](mailto:gnsstracker.support@icloud.com)
 
+## Receiver Setup tool
+
+[`receiver-setup/`](receiver-setup/) has **GNSS Receiver Setup**, a small Mac/Windows
+tool. It sets a new u-blox F9P or X20 to the serial speeds and messages the bridge expects
+(UART1 at 460800 for data, UART2 at 115200 for corrections), as soon as you plug the
+receiver into the computer. Base stations are detected and left alone. See its
+[README](receiver-setup/README.md).
+
 ## Wiring (rover)
 
 | Receiver (EVK label) | ESP32-C6 pad | Signal | Speed |

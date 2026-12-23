@@ -6,3 +6,9 @@
 
 # Python cache from tools/
 __pycache__/
+
+# Receiver setup tool build output
+receiver-setup/.venv/
+receiver-setup/build/
+receiver-setup/dist/
+receiver-setup/*.spec

@@ -55,7 +55,7 @@ A base station reads RTCM from the receiver's UART2 at 115200 baud: **TXD 2** to
    - **Which board?** if more than one is connected.
    - **Flash as Rover or Base?** The default is the board's remembered role.
    - **For a base only:** Wi-Fi network and password, caster host and port, mountpoint,
-     and the caster upload (SOURCE) password.
+     the caster upload (SOURCE) password, and the receiver's baud rate (default 115200).
 
    On a Mac these questions appear as popups. On Windows and Linux they appear as small
    dialog windows, or as terminal prompts. Cancel at any point and nothing is written.
@@ -100,3 +100,7 @@ c++ -std=c++17 -O1 -Wall -Wextra -I include src/UplinkRouter.cpp \
 python3 host_tests/make_role_config_fixtures.py /tmp/gbcf
 c++ -std=c++17 -I include src/RoleConfig.cpp host_tests/test_role_config.cpp -o /tmp/trc && /tmp/trc /tmp/gbcf
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE). This covers the firmware and the Receiver Setup tool.

@@ -1,6 +1,10 @@
 # GNSS Receiver Setup
 
 Plug-in-and-go setup for u-blox ZED-F9P / NEO-F9P / ZED-X20P receivers used with the GNSS Tracker app.
+
+Tested on the u-blox **EVK-F9P-16** (NEO-F9P, HPG L1L5 1.40), **EVK-F9P-00** (ZED-F9P,
+HPG 1.32) and **EVK-X20P-00** (ZED-X20P, HPG 2.02). Tried it on another receiver? Please
+tell us how it went: [gnsstracker.support@icloud.com](mailto:gnsstracker.support@icloud.com).
 It finds the receiver on USB (no port or baud needed), writes the UART1 settings the app's
 ESP32 BLE bridge expects, saves them to flash, and reads them back to verify.
 

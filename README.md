@@ -16,6 +16,21 @@ The full setup guide, including the wiring diagram, is in the
 [GNSS Tracker User Manual](https://phil-smith25.github.io/gnss-tracker-site/GNSS-Tracker-User-Manual.epub).
 Support: [gnsstracker.support@icloud.com](mailto:gnsstracker.support@icloud.com)
 
+## Receivers tested
+
+| Receiver board | Module | Bands | Firmware tested | Result |
+|---|---|---|---|---|
+| u-blox **EVK-F9P-16** | NEO-F9P | L1 / L5 | HPG L1L5 1.40 | Works fully, including RTK FIXED (rover and base) |
+| u-blox **EVK-F9P-00** | ZED-F9P | L1 / L2 | HPG 1.32 | Works. RTK needs an L1/L2 or all-band correction source |
+| u-blox **EVK-X20P-00** | ZED-X20P | L1 / L2 / L5 (and E6) | HPG 2.02 | Works fully, including RTK FIXED at 20 Hz |
+
+Bridge board tested: **SparkFun Qwiic Dev ESP32-C6**.
+
+Other boards built on these modules should work but haven't been tested. If you try one,
+please e-mail [gnsstracker.support@icloud.com](mailto:gnsstracker.support@icloud.com) with
+the board, module and firmware version and how well it worked. Receivers users report working
+well are listed on the [support page](https://phil-smith25.github.io/gnss-tracker-site/support.html#reported-by-users).
+
 ## Receiver Setup tool
 
 [`receiver-setup/`](receiver-setup/) has **GNSS Receiver Setup**, a small Mac/Windows
